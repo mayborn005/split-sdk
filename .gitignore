@@ -6,8 +6,6 @@ dist/
 scripts/bundle-size-report.json
 
 # Environment
-.env
-.env.local
 *.env.*
 
 # TypeScript incremental build info
@@ -32,7 +30,6 @@ test-results/
 Thumbs.db
 
 # IDE / editor
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -76,3 +73,4 @@ __vitest_browser__/
 # Lock files (keep package-lock.json but ignore others)
 yarn.lock
 pnpm-lock.yaml
+config.bat
